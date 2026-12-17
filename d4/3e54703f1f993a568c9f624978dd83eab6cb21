@@ -1,0 +1,14 @@
+.gitignore
+  h_5158a477a6231b 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d43e54703f1f993a568c9f624978dd83eab6cb21",
+  "prompts": {},
+  "humans": {
+    "h_5158a477a6231b": {
+      "author": "Jason Sherron <jsherron@cloudflare.com>"
+    }
+  }
+}
