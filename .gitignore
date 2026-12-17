@@ -1,1 +1,3 @@
 node_modules
+# Machine-local output (config reviews, reports); never committed.
+/local/
